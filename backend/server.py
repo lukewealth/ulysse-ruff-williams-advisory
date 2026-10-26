@@ -12,6 +12,8 @@ from functools import wraps
 from pymongo import MongoClient
 from pymongo.errors import PyMongoError
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 app = Flask(__name__)
